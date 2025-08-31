@@ -1,0 +1,4 @@
+#identificador objecte per a pode instanciar el vostre, nom de l'arxiu, nom MAPA [si; multiples instàncies],inici torn,fi torn
+142020,OFAV14202,OF3,12,18,,
+7,Torniquets,TO2;TO4;TO6,,
+7,AVE,AR1;AR2,,
